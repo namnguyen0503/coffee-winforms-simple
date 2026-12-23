@@ -14,7 +14,7 @@ Phần mềm quản lý quán cà phê **Nguyễn Văn Coffee** viết bằng **
   - `warehouse/` — Phân hệ Thủ kho: `frmWarehouse`, `frmWarehouseHistory`.
   - `admin/` — Phân hệ Quản trị: `frmAdminIndex`, `frmAdminMenu`, `frmAdminOrders`, `frmAdminVouchers`, `frmAdminCashFlow`, `frmAdminSchedules`, `frmAdminUsers`, `frmAdminReports`.
 - `docs/` — Báo cáo, slide thuyết trình (`Slide_Phan_POS_Session_Nam2.pptx`), kịch bản demo (`Kich_Ban_Quay_Video_POS_Session.docx`) và ảnh chụp giao diện (`screenshots_pos/`).
-- `videos/` — Video thuyết trình & demo phần POS/Session (`Thuyet_Trinh_Demo_POS_Nam.mp4`).
+- `videos/` — Video thuyết trình & demo phần POS/Session (`Thuyet_Trinh_Demo_Phan_POS_Session_NguyenDanhNhatNam_109337.mp4`).
 
 ## Hướng dẫn chạy
 1. **Khởi tạo CSDL:** Mở `database/CoffeeShopDb_Simple.sql` trong SQL Server Management Studio (SSMS) và nhấn **Execute (`F5`)**.
