@@ -100,6 +100,7 @@
             // 
             // txtMaMon
             // 
+            this.txtMaMon.Enabled = false;
             this.txtMaMon.Location = new System.Drawing.Point(72, 25);
             this.txtMaMon.Name = "txtMaMon";
             this.txtMaMon.ReadOnly = true;

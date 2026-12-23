@@ -72,6 +72,7 @@
             // 
             // txtId
             // 
+            this.txtId.Enabled = false;
             this.txtId.Location = new System.Drawing.Point(76, 27);
             this.txtId.Name = "txtId";
             this.txtId.ReadOnly = true;
@@ -249,7 +250,7 @@
             // colNgayTao
             // 
             this.colNgayTao.DataPropertyName = "Ngày tạo";
-            dataGridViewCellStyle2.Format = "dd/MM/yyyy HH:mm";
+            dataGridViewCellStyle2.Format = "dd/MM/yyyy";
             this.colNgayTao.DefaultCellStyle = dataGridViewCellStyle2;
             this.colNgayTao.FillWeight = 130F;
             this.colNgayTao.HeaderText = "Ngày tạo";

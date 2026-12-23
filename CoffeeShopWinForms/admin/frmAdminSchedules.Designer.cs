@@ -78,6 +78,7 @@
             // 
             // txtId
             // 
+            this.txtId.Enabled = false;
             this.txtId.Location = new System.Drawing.Point(95, 25);
             this.txtId.Name = "txtId";
             this.txtId.ReadOnly = true;

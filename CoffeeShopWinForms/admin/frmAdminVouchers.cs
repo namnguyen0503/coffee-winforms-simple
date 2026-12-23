@@ -1,6 +1,8 @@
 using System;
 using System.Data;
 using System.Data.SqlClient;
+using System.Globalization;
+using System.Text.RegularExpressions;
 using System.Windows.Forms;
 
 namespace CoffeeShopWinForms
@@ -104,9 +106,18 @@ namespace CoffeeShopWinForms
             }
         }
 
+        private string chuanhoa(string s)
+        {
+            s = s.Trim();
+            s = Regex.Replace(s, @"\s+", " ");
+            s = s.ToLower();
+            return CultureInfo.CurrentCulture.TextInfo.ToTitleCase(s);
+        }
+
         private void btnThem_Click(object sender, EventArgs e)
         {
             string code = txtMaCode.Text.Trim().ToUpper();
+            txtMoTa.Text = chuanhoa(txtMoTa.Text);
             if (code == "")
             {
                 MessageBox.Show("Vui lòng nhập mã giảm giá!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -115,7 +126,7 @@ namespace CoffeeShopWinForms
             }
 
             int phanTram = Convert.ToInt32(numPhanTram.Value);
-            string moTa = txtMoTa.Text.Trim();
+            string moTa = txtMoTa.Text;
 
             try
             {
