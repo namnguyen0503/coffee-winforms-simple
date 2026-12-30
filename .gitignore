@@ -9,3 +9,5 @@ TestResults/
 .vscode/
 !src/CoffeeShop.WinForms/appsettings.json
 /php_version(old)/
+/Phan_mem_quan_ly_quan_ca_phe_lop_LTWN08/
+/Phan_mem_quan_ly_quan_ca_phe_lop_LTWN08.7z
